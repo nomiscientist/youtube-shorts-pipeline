@@ -1,5 +1,6 @@
 """CLI entry point — python -m verticals."""
 
+import utils.session
 import argparse
 import sys
 import time
